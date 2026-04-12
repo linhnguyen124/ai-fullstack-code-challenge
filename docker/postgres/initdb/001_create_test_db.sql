@@ -1,0 +1,1 @@
+CREATE DATABASE mini_campaign_manager_test;
